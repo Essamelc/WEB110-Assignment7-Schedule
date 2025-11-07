@@ -22,7 +22,7 @@ Source Control (suggested commits):
   5) Final polish: citations + dates
 
 GitHub Pages (replace username if needed):
-  https://EssamElchami.github.io/WEB110-Assignment7-Schedule/
+  https://github.com/Essamelc/WEB110-Assignment7-Schedule.git
 
 Repository URL example (.git):
   https://github.com/EssamElchami/WEB110-Assignment7-Schedule.git
